@@ -6,7 +6,7 @@ We recommend using a tool called Node Version manager ([nvm](https://github.com/
 
 1. Uninstall current version of Node 
     * These steps are going to vary depending on how original installation method, several methods are outlined in this [stack overflow post](https://stackoverflow.com/questions/11177954/how-do-i-completely-uninstall-node-js-and-reinstall-from-beginning-mac-os-x)
-    * Standard node install: `sudo rm -rf /usr/local/bin/npm /usr/local/share/man/man1/node* /usr/local/lib/dtrace/node.d ~/.npm ~/.node-gyp /opt/local/bin/node opt/local/include/node /opt/local/lib/node_modules`
+    * Standard node install: `sudo rm -rf /usr/local/bin/node /usr/local/bin/npm /usr/local/share/man/man1/node* /usr/local/lib/dtrace/node.d ~/.npm ~/.node-gyp /opt/local/bin/node opt/local/include/node /opt/local/lib/node_modules`
 2. Install latest version of [nvm](https://github.com/creationix/nvm)
     * The command will complain if you don't have a .bashrc or .bash_profile in your home directory. If you do not, open a terminal and type `touch ~/.bash_profile`
     * Run the curl install, version may be more current on the nvm Github repository `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash`
