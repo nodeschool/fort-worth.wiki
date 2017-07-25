@@ -13,8 +13,8 @@ We recommend using a tool called Node Version manager ([nvm](https://github.com/
     * Close your terminal session completely (Command+Q) and re-open your terminal
     * Running `nvm` should produce the default help documentation
 3. Install node with NVM
-    * Run `nvm install node` to get the latest version of node
-    * If you want a specific version, you can run `nvm install {version}`. 
+    * Run `nvm install node` to get the latest version of node. At this point you a fully functional version of node installed aliased as the 'default'. 
+    * If you want a specific version, you can run `nvm install {version}`. The nvm utility will then allow you to switch between them with `nvm use {version}`. Please see the nvm documentation for more advanced usage. 
 4. Profit?
 
 
